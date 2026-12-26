@@ -12,7 +12,7 @@ This project uses machine learning to model snow-water equivalent (SWE) across t
 
 A report on the first project phase can be viewed on my GitHub pages [site](https://rainihelmstadter.github.io/earth-data-analytics-portfolio-2025/predicting_swe_ml.html).
 
-In the second phase of the project, I developed an ensemble of models and used MACA downscaled models to project future SWE. A report on this phase can be viewed in this repository at [this]() link.
+In the second phase of the project, I developed an ensemble of models and used MACA downscaled models to project future SWE. A report on this phase can be viewed in this repository at [this](./writing/Helmstadter_Future-SWE-Prediction.pdf) link.
 
 ### Data Sources
 
